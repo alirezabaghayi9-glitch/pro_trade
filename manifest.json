@@ -1,0 +1,20 @@
+
+{
+  "id": "./",
+  "name": "Pro_trade - ژورنال معاملاتی",
+  "short_name": "Pro_trade",
+  "description": "ژورنال حرفه‌ای معاملات ارز دیجیتال، سهام آمریکا، فارکس و بورس ایران",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "categories": [
+    "finance",
+    "productivity",
+    "utilities"
+  ]
+}
